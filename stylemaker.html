@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stylemaker – Fallstudie – Raluca Jidvian</title>
+<meta name="description" content="Fallstudie: Konzept und Web-App für persönliche Stilberatung mit Stil-Test, Farbtyp, Figur, Looks und Farb-Check, auf Deutsch, Rumänisch und Englisch.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="de_DE">
+<meta property="og:title" content="Stylemaker – Fallstudie – Raluca Jidvian">
+<meta property="og:description" content="Fallstudie: Konzept und Web-App für persönliche Stilberatung mit Stil-Test, Farbtyp, Figur, Looks und Farb-Check, auf Deutsch, Rumänisch und Englisch.">
+<meta property="og:url" content="https://www.ralucajidvian.de/stylemaker.html">
+<meta property="og:image" content="https://www.ralucajidvian.de/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+<main class="legal case">
+  <a class="back" href="./">← Zurück zur Startseite</a>
+
+  <p class="eyebrow">Fallstudie · Produktkonzept · UX/UI & Frontend</p>
+  <h1>Stylemaker: Eine Stilberatung, die jeden Morgen eine Antwort gibt</h1>
+  <p class="lead">Das Konzept einer Styling-App für Frauen und Männer. Ein kurzer Test ergibt Farbtyp, Figur und Stil, danach schlägt die App jeden Tag einen passenden Look vor und prüft im Laden, ob eine Farbe steht.</p>
+
+  <dl class="facts">
+    <div><dt>Rolle</dt><dd>Konzept, UX, UI-Design, Texte, Frontend</dd></div>
+    <div><dt>Zeitraum</dt><dd>November 2026</dd></div>
+    <div><dt>Technik</dt><dd>HTML, CSS, JavaScript, PWA, ohne Framework</dd></div>
+    <div><dt>Status</dt><dd><a href="https://dandelion1111r.github.io/stylemaker/" rel="noopener">Prototyp ansehen</a></dd></div>
+  </dl>
+
+  <div class="numbers">
+    <div><strong>13</strong><span>Fragen im Stil-Test, etwa 2 Minuten</span></div>
+    <div><strong>5</strong><span>Bereiche in der App: Heute, Stilformel, Looks, Garderobe, Check</span></div>
+    <div><strong>3</strong><span>Sprachen: Deutsch, Rumänisch, Englisch</span></div>
+    <div><strong>0</strong><span>Daten, die den Browser verlassen</span></div>
+  </div>
+
+  <section class="summary" aria-labelledby="blick">
+    <h2 id="blick">Auf einen Blick</h2>
+    <p><b>Problem</b>Eine Stil- und Farbberatung ist teuer und einmalig. Danach steht man trotzdem jeden Morgen vor dem Schrank.</p>
+    <p><b>Lösung</b>Ein kurzer Test, eine verständliche Stilformel und eine App, die im Alltag hilft: Look für heute, Anlässe, Garderobe, Farb-Check.</p>
+    <p><b>Meine Rolle</b>Konzept, Struktur, Texte, visuelles Design und Frontend, mit KI-Unterstützung beim Code.</p>
+    <p><b>Ergebnis</b>Ein installierbarer Prototyp, der auch offline funktioniert. Noch nicht mit Nutzerinnen und Nutzern getestet.</p>
+  </section>
+
+  <p class="mock-note">Stylemaker ist ein eigenes Konzept, keine veröffentlichte App. Die Empfehlungen sind allgemeine Stilregeln. Die Fotos stammen von Pexels.</p>
+
+  <h2>Ausgangslage</h2>
+  <p>Viele wissen nicht, welche Farben und Schnitte ihnen stehen. Eine persönliche Farb- und Stilberatung hilft, kostet aber viel und bleibt ein einmaliger Termin. Die meisten Styling-Apps zeigen dagegen Trends oder verkaufen Kleidung, ohne die eigene Person zu kennen.</p>
+  <p>Stylemaker soll beides verbinden: das Wissen einer Beratung und eine Hilfe, die man jeden Tag öffnet. Für Frauen und Männer, ohne Konto und ohne dass persönliche Daten irgendwo hochgeladen werden.</p>
+
+  <h2>Erst nur eine Landingpage, dann eine echte App</h2>
+  <p>Die erste Version war eine einzige lange Seite mit allen Funktionen untereinander. Sie sah gut aus, war aber für den Alltag zu schwer zu nutzen: Wer morgens nur wissen wollte, was er anziehen soll, musste scrollen und suchen. Deshalb habe ich das Produkt geteilt.</p>
+  <ul>
+    <li><strong>Eine kurze Landingpage</strong> erklärt in drei Schritten, was Stylemaker kann, und führt zum Test.</li>
+    <li><strong>Eine eigene App</strong> mit fünf Bereichen in einer festen Leiste unten, wie bei einer nativen App: Heute, Stilformel, Looks, Garderobe und Check.</li>
+  </ul>
+  <figure>
+    <a href="img/stylemaker-app.webp" class="zoom"><img src="img/stylemaker-app.webp" alt="Fünf Bildschirme der Stylemaker-App auf dem Smartphone: die erste Testfrage „Was möchtest du erreichen?“, der Bereich Heute mit dem Look des Tages, die Stilformel mit Farbtyp Sommer, Form Sanduhr und Gesicht Oval, die Looks und der Farb-Check mit Foto-Auswahl." width="1600" height="544" loading="lazy"></a>
+    <figcaption>Der Test und vier der fünf Bereiche der App, hier mit dem Beispielprofil. Fotos: Pexels.</figcaption>
+  </figure>
+
+  <h2>Eine Frage pro Bildschirm, damit der Test leicht bleibt</h2>
+  <p>Der Stil-Test hat 13 Fragen, zu Haut, Haar, Augen, Kontrast, Figur und Stil. Jede steht allein auf einem Bildschirm, mit großen Antwortflächen, die sich gut mit dem Daumen treffen lassen. Ein Hinweis vor dem Start sagt, worauf es ankommt: Tageslicht, ohne Make-up, mit der natürlichen Haarfarbe im Kopf. Das Gewicht ist freiwillig.</p>
+
+  <h2>Das Ergebnis heißt Stilformel und erklärt immer das Warum</h2>
+  <p>Am Ende steht kein Etikett, sondern eine Formel aus vier Bausteinen: Farbe, Form, Gesicht sowie Stil und Pflege. Zu jedem Baustein gibt es eine kurze Begründung, zum Beispiel „Taille zeigen und die Balance halten“. So versteht man die Empfehlung und kann sie selbst anwenden.</p>
+  <figure>
+    <a href="img/stylemaker-bausteine.webp" class="zoom"><img src="img/stylemaker-bausteine.webp" alt="Abschnitt der Landingpage mit vier Fotos und den Bausteinen Farbe, Form, Gesicht sowie Stil und Pflege, jeweils mit einer kurzen Erklärung." width="1600" height="922" loading="lazy"></a>
+    <figcaption>Vier Bausteine, mit echten Fotos von Frauen und Männern verschiedenen Alters. Fotos: Pexels.</figcaption>
+  </figure>
+
+  <h2>Der Farb-Check hilft genau dort, wo man entscheidet: im Laden</h2>
+  <p>Man fotografiert ein Teil, tippt auf die Farbe im Bild, und die App vergleicht sie mit der eigenen Palette. Für die Farbprobe kann man außerdem ein eigenes Foto neben eine passende und eine ungünstige Farbe legen, wie bei einer Beratung mit Tüchern. Das Foto bleibt dabei im Browser und wird nirgends hochgeladen.</p>
+
+  <h2>Ein ruhiger, hochwertiger Look mit sehr wenig Text</h2>
+  <p>Mode lebt von Bildern. Deshalb habe ich einen editorialen Stil gewählt: Elfenbein, Tinte und ein Champagner-Akzent, eine elegante Didone für Titel und große Fotografie mit echten Menschen statt Illustrationen. Texte sind kurz, die App spricht in einfachen Sätzen.</p>
+  <figure>
+    <a href="img/stylemaker-start.webp" class="zoom"><img src="img/stylemaker-start.webp" alt="Startseite von Stylemaker: links der Titel „Dein Stil. Präzise.“ mit dem Button Stil-Test beginnen, rechts ein großes Foto einer Frau in hellem Strick auf einem Sessel." width="1600" height="1000" loading="lazy"></a>
+    <figcaption>Die Startseite: eine Aussage, ein Bild, ein klarer nächster Schritt. Foto: Pexels.</figcaption>
+  </figure>
+
+  <h2>Viele Iterationen in kurzer Zeit</h2>
+  <p>Das Konzept hat sich in wenigen Tagen stark verändert, und jede Runde hat eine Frage beantwortet:</p>
+  <ul>
+    <li><strong>Name:</strong> von „STYLE AI“ über „Ton sur Ton“ zu „Stylemaker“, kurz, international und ohne falsches KI-Versprechen.</li>
+    <li><strong>Bildsprache:</strong> von einer schlichten Seite zu einem editorialen Look mit echter Fotografie.</li>
+    <li><strong>Struktur:</strong> von einer langen Seite zu einem geführten Weg in drei Schritten, dann zu Landingpage und App.</li>
+    <li><strong>Test:</strong> sechs weitere Stilrichtungen, damit sich mehr Menschen wiederfinden, von Boho bis Preppy.</li>
+    <li><strong>Feinschliff:</strong> stärkere Kontraste, einheitliche Begriffe und rechtliche Links auch in der App.</li>
+  </ul>
+
+  <h2>Barrierefreiheit und Datenschutz von Anfang an</h2>
+  <p>Die App hat einen Link „Zum Inhalt springen“ für die Tastatur, ausreichende Kontraste und große Touch-Flächen. Schriften sind lokal eingebunden, es gibt keine Cookies und kein Tracking. Als Web-App lässt sich Stylemaker auf dem Startbildschirm installieren und funktioniert auch offline.</p>
+
+  <h2>Mit KI gebaut, von mir entschieden</h2>
+  <p>Den Code habe ich mit Unterstützung von Claude geschrieben. Idee, Struktur, Texte, Bildauswahl und die Entscheidungen zu jeder Iteration kamen von mir.</p>
+
+  <h2>Was ich gelernt habe</h2>
+  <ul>
+    <li><strong>Eine schöne Seite ist noch kein Produkt.</strong> Erst die Trennung in Landingpage und App hat Stylemaker im Alltag nutzbar gemacht.</li>
+    <li><strong>Ein Ergebnis braucht eine Begründung.</strong> „Sommer“ allein hilft niemandem, „warum“ und „was jetzt“ machen den Unterschied.</li>
+    <li><strong>Ein Name ist auch eine Designentscheidung.</strong> Er muss in drei Sprachen funktionieren und darf nichts versprechen, was das Produkt nicht hält.</li>
+  </ul>
+
+  <h2>Nächste Schritte</h2>
+  <p>Den Stil-Test mit echten Personen ausprobieren, vor allem die Fragen zu Farbtyp und Figur, die Empfehlungen mit einer Stilberaterin prüfen und die App danach in Figma weiterentwickeln.</p>
+
+  <h2>Lust auf mehr?</h2>
+  <p>Ich freue mich über Fragen zu diesem Projekt oder ein Gespräch über eine Stelle im Bereich UX/UI und Frontend.</p>
+  <nav aria-label="Kontakt">
+    <a href="https://dandelion1111r.github.io/stylemaker/" rel="noopener">Prototyp ausprobieren</a>
+    <a href="https://www.linkedin.com/in/ralucajidvian">LinkedIn</a>
+    <a href="mailto:jidvian.raluca@yahoo.com">E-Mail schreiben</a>
+    <a href="./">Alle Projekte</a>
+  </nav>
+</main>
+<footer>
+  <span>© 2026 Raluca Jidvian · Bayern</span>
+  <nav aria-label="Footer"><a href="https://www.linkedin.com/in/ralucajidvian">LinkedIn</a><a href="https://github.com/Dandelion1111r">GitHub</a><a href="impressum.html">Impressum</a><a href="datenschutz.html">Datenschutz</a></nav>
+</footer>
+</body>
+</html>
